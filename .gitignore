@@ -1,0 +1,43 @@
+# ---------- Datasets (large, not in git) ----------
+datasets/
+
+# ---------- Notebooks output / artifacts ----------
+# Weights
+notebooks/best_model*.pt
+# Predictions
+notebooks/submission*.csv
+# Temp / scratch
+notebooks/*.txt
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ---------- Environments ----------
+.venv/
+venv/
+env/
+
+# ---------- Editors / OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---------- Logs / scratch ----------
+*.log
+
+# ---------- Helper dumps created during analysis ----------
+3_MODEL_*.txt
+etl_dump.txt
+etl1_dump.txt
+eda_dump.txt
